@@ -27,7 +27,8 @@
 <tr>
 <td width="50%" valign="top">
 
-<img src="https://readme-typing-svg.demolab.com/?lines=👋+Hey!+I'm+Mofassil;🎓+Fresh+MCA+Graduate;💻+Full+Stack+Developer;🚀+Ready+to+Make+Impact;&font=Fira%20Code&center=false&width=400&height=50&color=58a6ff&vCenter=true&size=16&pause=1000" alt="Dynamic Introduction"/>
+![Dynamic Introduction](https://readme-typing-svg.demolab.com/?lines=👋+Hey!+I'm+Mofassil;🎓+Fresh+MCA+Graduate;💻+Full+Stack+Developer;🚀+Ready+to+Make+Impact;&font=Fira%20Code&center=false&width=400&height=50&color=58a6ff&vCenter=true&size=16&pause=1000)
+
 
 <br/>
 
